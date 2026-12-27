@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found - Kadha</title>
+<meta name="robots" content="noindex">
+<script>
+// The movie tracker moved from kadha.org to padam.kadha.org. Forward its old links.
+if (/^\/(app|auth|admin|friends|media|privacy|profile|settings|share|terms|u)(\/|$)/.test(location.pathname)) {
+  location.replace('https://padam.kadha.org' + location.pathname + location.search + location.hash);
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="lost">
+  <img src="/mark.svg" width="100" height="80" alt="">
+  <h1>We didn’t see anything.</h1>
+  <p>There’s no page at this address.</p>
+  <a class="button" href="/">Go to the Kadha home page</a>
+</main>
+</body>
+</html>

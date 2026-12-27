@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kadha: software that minds its own business</title>
+<meta name="description" content="Kadha makes games and apps that ask for very little and give you your money’s worth. Home of Project PTKRA, Padam and World’s on Fire.">
+<link rel="canonical" href="https://kadha.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kadha">
+<meta property="og:title" content="Kadha: software that minds its own business">
+<meta property="og:description" content="Games and apps that ask for very little and give you your money’s worth.">
+<meta property="og:url" content="https://kadha.org/">
+<meta property="og:image" content="https://kadha.org/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc21a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a href="/" aria-label="Kadha home"><img src="/logo.svg" width="150" height="40" alt="Kadha"></a>
+    <nav aria-label="Main">
+      <a href="#work">Games and apps</a>
+      <a href="#promises">Our promises</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Software that minds its own business.</h1>
+        <p>Kadha makes games and apps that ask for very little and give you your money’s worth.</p>
+        <a class="button" href="#work">See what we make</a>
+      </div>
+      <svg class="eye" viewBox="0 17 100 80" aria-hidden="true">
+        <path class="red" d="M50 64V84"/>
+        <path d="M24 53 14 69M76 53 86 69M8 30C24 65 76 65 92 30"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <h2>Games and apps</h2>
+      <article class="wide">
+        <img src="/img/ptkra-ride.webp" width="1280" height="720" alt="Driving a yellow taxi past palm trees, while the passenger asks to go slowly because they are carrying eggs">
+        <div>
+          <h3>Project PTKRA</h3>
+          <p class="status">Game, coming soon to Windows, Linux and Android</p>
+          <p>Drive a taxi around northern Alappuzha, Kerala, on 25 km of roads that follow the real ones. Pick up passengers, pay off the car, and take the coast road home.</p>
+          <a href="https://github.com/muhsin7majeed/project-ptkra">Follow it on GitHub</a>
+        </div>
+      </article>
+      <div class="two">
+        <article>
+          <div class="pic padam"><img src="/img/padam-diary.webp" width="1130" height="640" loading="lazy" alt="The Padam diary, with viewing totals and a calendar of days watched"></div>
+          <h3>Padam</h3>
+          <p class="status">Web app, free during the beta</p>
+          <p>A private diary for the movies and TV you watch. You don’t need an email address to join, and you can export or delete everything whenever you like.</p>
+          <a href="https://padam.kadha.org">Open Padam</a>
+        </article>
+        <article>
+          <div class="pic wof"><img src="/img/worlds-on-fire.webp" width="410" height="913" loading="lazy" alt="A pixel-art jet firing at an enemy in space"></div>
+          <h3>World’s on Fire</h3>
+          <p class="status">Game, free in your browser</p>
+          <p>A small arcade shooter. Fight off endless enemies, upgrade your jet, and see how long you last. Works with a keyboard or touch.</p>
+          <a href="https://wof.muhsi.in">Play now</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="promises" id="promises">
+    <div class="wrap">
+      <h2>What we promise</h2>
+      <ul>
+        <li><h3>We’d rather not know</h3><p>If an app works without your details, it won’t ask for them. No unnecessary analytics either. If we ever need to measure something, we’ll tell you what and why.</p></li>
+        <li><h3>A price, not a trap</h3><p>When something costs money, you pay a fair price for it. No unnecessary subscriptions. If something has to have one, we’ll explain what it pays for.</p></li>
+        <li><h3>Where the money goes</h3><p>What we charge pays for making things and keeping them running. If it costs us less, it should cost you less.</p></li>
+        <li><h3>Built with AI, and open about it</h3><p>AI helps a very small team make more than it otherwise could. The care, and the blame, stay with us.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <h2>Kadha means story <span lang="ml">കഥ</span></h2>
+      <div>
+        <p>It’s a Malayalam word, from Kerala in the south of India. Kadha is run by <a href="https://muhsi.in">Muhsin</a>, a developer who wanted one home for their games and apps, and a few rules for making them.</p>
+        <p>Follow along on Instagram to hear about new games and apps.</p>
+        <a class="button" href="https://www.instagram.com/kadha_org/">Follow @kadha_org</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="/logo-light.svg" width="120" height="32" alt="Kadha">
+    <p>No unnecessary subscriptions or analytics, and we’re open about the rest.</p>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.instagram.com/kadha_org/">Instagram</a>
+      <a href="https://github.com/muhsin7majeed">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script>
+// The movie tracker used to live here. Remove the service workers it left behind.
+navigator.serviceWorker?.getRegistrations().then((all) => all.forEach((r) => r.unregister()));
+</script>
+</body>
+</html>
