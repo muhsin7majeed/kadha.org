@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project PTKRA: a relaxed taxi game set in Kerala</title>
+<meta name="description" content="A relaxed taxi game by the sea, in Kerala. Pick people up, drive gently and take the coast road home. Watch the trailer and join the free beta.">
+<link rel="canonical" href="https://kadha.org/ptkra/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kadha">
+<meta property="og:title" content="Project PTKRA: a relaxed taxi game by the sea">
+<meta property="og:description" content="Pick people up, drive gently and take the coast road home. Watch the trailer and join the free beta.">
+<meta property="og:url" content="https://kadha.org/ptkra/">
+<meta property="og:image" content="https://kadha.org/ptkra/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A yellow taxi on the beach at sunset, with the Project PTKRA logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc21a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/ptkra/ptkra.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "VideoGame",
+   "@id": "https://kadha.org/ptkra/#game",
+   "name": "Project PTKRA",
+   "url": "https://kadha.org/ptkra/",
+   "description": "A relaxed taxi-driving game set in northern Alappuzha, Kerala.",
+   "image": "https://kadha.org/ptkra/img/share.jpg",
+   "genre": ["Driving", "Simulation"],
+   "gamePlatform": ["Android", "Windows", "Linux"],
+   "playMode": "SinglePlayer",
+   "inLanguage": "en",
+   "publisher": {"@type": "Organization", "@id": "https://kadha.org/#kadha", "name": "Kadha", "url": "https://kadha.org/"}
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Project PTKRA trailer",
+   "description": "Pick people up, drive the coast road and stay out late in Project PTKRA, a relaxed taxi game set in Kerala.",
+   "thumbnailUrl": "https://kadha.org/ptkra/img/share.jpg",
+   "contentUrl": "https://kadha.org/ptkra/trailer.mp4",
+   "uploadDate": "2026-12-27T00:00:00+05:30",
+   "duration": "PT1M12S",
+   "about": {"@id": "https://kadha.org/ptkra/#game"}
+  }
+ ]
+}
+</script>
+</head>
+<body class="game">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a href="/" aria-label="Kadha home"><img src="/logo.svg" width="150" height="40" alt="Kadha"></a>
+    <nav aria-label="Main">
+      <a href="#trailer">Trailer</a>
+      <a href="#game">The game</a>
+      <a href="#beta">Join the beta</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="sunset">
+    <picture>
+      <source media="(max-width:1000px)" srcset="/ptkra/img/hero-phone.webp" width="900" height="1250">
+      <img src="/ptkra/img/hero.webp" width="2000" height="1440" fetchpriority="high" alt="A yellow taxi driving along the beach at sunset">
+    </picture>
+    <div class="wrap">
+      <h1>Project <span>PTKRA</span></h1>
+      <p>A relaxed taxi game by the sea, in Kerala. Pick people up, drive gently, and take the coast road home.</p>
+      <div class="actions">
+        <a class="button" href="#beta">Join the free beta</a>
+        <a class="plain" id="play" href="#trailer">Watch the trailer</a>
+      </div>
+      <p class="note">In beta for Android, Windows and Linux. More on the way.</p>
+    </div>
+  </section>
+
+  <section class="trailer" id="trailer">
+    <div class="wrap">
+      <h2>Come for a drive</h2>
+      <video id="film" controls playsinline preload="none" width="1280" height="720" poster="/ptkra/img/dusk.webp" aria-label="Project PTKRA trailer">
+        <source src="/ptkra/trailer.mp4" type="video/mp4">
+        <a href="/ptkra/trailer.mp4">Download the trailer</a>
+      </video>
+    </div>
+  </section>
+
+  <section class="ride" id="game">
+    <div class="wrap">
+      <figure>
+        <img src="/ptkra/img/ride.webp" width="1280" height="720" loading="lazy" alt="Following the taxi down a coast road while the passenger talks">
+        <figcaption>
+          <blockquote>“I have eggs with me. Slowly over the holes, please.”</blockquote>
+          <p>Some passengers are late. Some are sightseeing. Some have eggs. Get them there in one piece and they’ll tip.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <img src="/ptkra/img/paid.webp" width="1280" height="720" loading="lazy" alt="The taxi stopped outside a row of shops after a five-star ride">
+        <figcaption>
+          <blockquote>“Not one broken. Bless you.”</blockquote>
+          <p>Drive well and people remember you. Some will start ringing you, and tell you a little more each ride.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="place">
+    <div class="wrap">
+      <div class="intro">
+        <h2>Real roads, no rush</h2>
+        <p>The map follows the real roads of northern Alappuzha. Catch the sunset by the water, wait out a storm, or stay on for the night fares.</p>
+      </div>
+      <img class="big" src="/ptkra/img/night.webp" width="1280" height="720" loading="lazy" alt="A wet road at night, with a road sign in Malayalam and English">
+      <img src="/ptkra/img/rain.webp" width="1280" height="720" loading="lazy" alt="The view from the driver’s seat in heavy rain, with drops on the glass">
+      <img src="/ptkra/img/car-eugene.webp" width="900" height="506" loading="lazy" alt="A green jeep taxi on a sunny beach">
+    </div>
+  </section>
+
+  <section class="uncle">
+    <img src="/ptkra/img/kiri86.webp" width="1600" height="900" loading="lazy" alt="An old red coupe with a taxi sign, parked among palms at sunset">
+    <div class="wrap">
+      <h2>One car isn’t for sale</h2>
+      <p>Start small, on a loan, and save up for something better. But the old red one was your uncle’s. You’ll have to earn those keys.</p>
+    </div>
+  </section>
+
+  <section class="beta" id="beta">
+    <div class="wrap">
+      <img src="/ptkra/img/logo.svg" width="500" height="400" loading="lazy" alt="Project PTKRA logo: a red taxi, two palms and the setting sun">
+      <div>
+        <h2>Come and drive it early</h2>
+        <p>The beta is free, and the whole story is there to play. Expect a few rough edges. New places to drive and new things to do are on the way.</p>
+        <p>Tell us if you play on Android, Windows or Linux, and we’ll write back with how to get it.</p>
+        <a class="button" href="mailto:kadha.org@gmail.com?subject=PTKRA%20beta&amp;body=Hi%2C%20I%27d%20like%20to%20try%20the%20beta.%20I%20play%20on%3A%20">Ask for the beta</a>
+        <p class="follow">Or write to <a href="mailto:kadha.org@gmail.com">kadha.org@gmail.com</a>. For news, follow <a href="https://www.instagram.com/kadha_org/">@kadha_org</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="small">
+    <div class="wrap">
+      <p>Play with touch, a gamepad, or keyboard and mouse. No account needed. Your car always survives. Your rating might not.</p>
+      <p>Made with some help from AI, and the work of many generous artists. <a href="/ptkra/credits/">See the credits</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="/" aria-label="Kadha home"><img src="/logo-light.svg" width="120" height="32" alt="Kadha"></a>
+    <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Car models by Daniel Zhabotinsky and others, <a href="/ptkra/credits/">CC BY 4.0</a>.</p>
+    <nav aria-label="Elsewhere"><a href="https://www.instagram.com/kadha_org/">Instagram</a></nav>
+  </div>
+</footer>
+<script>
+document.getElementById('play').addEventListener('click', () => {
+  document.getElementById('film').play().catch(() => {});
+});
+</script>
+</body>
+</html>
